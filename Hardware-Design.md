@@ -1,0 +1,1 @@
+This page should contain the full hardware design, schematics, and instructions on how to reproduce the hardware from scratch. Probably a good idea to start with a list of required materials.
