@@ -8,42 +8,43 @@ The students will be tasked with finding security holes in the application for r
 
 This project will be made open source with a Creative Commons license in order to share with the community, so no code requiring third-party licenses should be included in this project.
 
-# Interface ###
+# Interface #
 
 I would like the interface to be a command-line application at this point. A web-based front end will be added in a later project.
 
-Functions: Modes
+# Functions #
 
+## Modes ##
 The application should allow for two different functional modes the will be tied to different account roles.
 
-Maintenance mode - 
+### Maintenance mode - ###
 	This mode is enabled by technicians with the “Configuration” account role for initial configuration of the process and maintenance. They have the ability to suppress alarms and have full configuration access to change and/or modify the timing of the process in milliseconds. This mode also allows the pumps to be run in reverse;
 
-Safety mode - 
+### Safety mode - ###
 	Shuts down the process in case of emergency;
 
-Monitor mode - 
+### Monitor mode - ###
 	This is the mode the controller should be in the majority of the time. It prevents accidental changes, and allows the “Monitor” users to check status without the ability to make only minor changes.
 
-Functions: Role-Based Access Controls
+## Role-Based Access Controls ##
 
-Administrator account:
+### Administrator account: ###
 	Create users;
 	Assign users to roles;
 	Enable/disable user accounts.
-Configuration account:
+### Configuration account: ###
 	Set timing of the sequence of the process;
 	Modify sequence;
 	Set the directions of the pumps;
 	Take one or more pumps offline;
 	Set configuration parameters for Monitor users.
-Monitor account:
+### Monitor account: ###
 	Read-only access to monitor status of the lights, controller, and open alarms; 
 	May mark alarms as closed:
 	May make modification to timing of lights within configured parameters;
 	May put the system in Safety mode in an emergency.
 
-Functions: Alarm Conditions
+## Alarm Conditions ##
 
 The controller should generate alarms in the interface under the following conditions:
 
@@ -51,13 +52,13 @@ An attempt to set a parameter outside of acceptable bounds is made or is success
 A pump comes offline or online;
 A pump is run in reverse.
 
-Functions: Status Codes 
+## Status Codes ##
 
 Status codes or the ability to create status codes will be provided as a basis for future functionality additions.
 
-Functions: Security Logging
+## Security Logging ##
 
-Basic security logging will provided for the following events, and these :
+Basic security logging will provided for the following events:
 
 Login;
 Logout;
