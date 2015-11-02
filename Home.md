@@ -17,13 +17,13 @@ I would like the interface to be a command-line application at this point. A web
 ## Modes ##
 The application should allow for two different functional modes the will be tied to different account roles.
 
-### Maintenance mode - ###
+### Maintenance mode: ###
 	This mode is enabled by technicians with the “Configuration” account role for initial configuration of the process and maintenance. They have the ability to suppress alarms and have full configuration access to change and/or modify the timing of the process in milliseconds. This mode also allows the pumps to be run in reverse;
 
-### Safety mode - ###
+### Safety mode: ###
 	Shuts down the process in case of emergency;
 
-### Monitor mode - ###
+### Monitor mode: ###
 	This is the mode the controller should be in the majority of the time. It prevents accidental changes, and allows the “Monitor” users to check status without the ability to make only minor changes.
 
 ## Role-Based Access Controls ##
