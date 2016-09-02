@@ -1,1 +1,3 @@
 This page should contain the full hardware design, schematics, and instructions on how to reproduce the hardware from scratch. Probably a good idea to start with a list of required materials.
+
+The design has gone through a few iterations as the original design consistently burned out the IC. We've since substituted a set of relays, and those handle the load perfectly. The original testing was done with a single motor and we will update here once the 3-motor configuration is tested and documented.
